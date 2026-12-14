@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Philario Perfume | Coming Soon to the UK</title>
-<meta name="description" content="Philario Perfume is arriving soon in the United Kingdom, online and in stores.">
+<meta name="description" content="Philario Perfume is coming soon to the United Kingdom, online and in-store.">
 <meta name="theme-color" content="#14110f">
 <meta property="og:title" content="Philario Perfume | Coming Soon to the UK">
-<meta property="og:description" content="Arriving soon in the United Kingdom, online and in stores.">
+<meta property="og:description" content="Coming soon to the United Kingdom, online and in-store.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://philario.co.uk/">
 <meta property="og:image" content="https://philario.co.uk/og.jpg">
@@ -79,12 +79,12 @@ footer{padding:0 24px 22px;text-align:center;font-size:.72rem;letter-spacing:.14
   </button>
 
   <section class="copy" id="copy">
-    <p class="eyebrow rv fm">Coming soon</p>
-    <h1 class="rv fm">Arriving soon in the <em>United Kingdom.</em></h1>
+    <p class="eyebrow rv fm">Philario Perfume</p>
+    <h1 class="rv fm">Coming soon to the <em>United Kingdom.</em></h1>
     <div class="rule rv" style="--d:.5s"></div>
-    <p class="where rv fm"><span>Online</span><i></i><span>In stores</span></p>
-    <p class="note rv" style="--d:.9s">Our website and our stores are opening soon.</p>
-    <p class="hint rv" style="--d:2.4s" id="hint">Press the bottle</p>
+    <p class="where rv fm"><span>Online</span><i></i><span>In-store</span></p>
+    <p class="note rv" style="--d:.9s">Our online shop and physical stores will be opening soon.</p>
+    <p class="hint rv" style="--d:2.4s" id="hint">Tap the bottle</p>
   </section>
 </main>
 
@@ -96,7 +96,6 @@ footer{padding:0 24px 22px;text-align:center;font-size:.72rem;letter-spacing:.14
   document.getElementById('y').textContent=new Date().getFullYear();
   var root=document.documentElement,bottle=document.getElementById('bottle'),img=bottle.querySelector('img'),
       copy=document.getElementById('copy'),hint=document.getElementById('hint'),cv=document.getElementById('mist');
-  if(matchMedia('(pointer:coarse)').matches)hint.textContent='Tap the bottle';
   var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,ctx=cv.getContext&&cv.getContext('2d');
   if(reduce||!ctx){hint.style.display='none';bottle.style.cursor='default';return}
   root.classList.add('js');
